@@ -45,3 +45,11 @@ external_id, customer, amount, status, submitted_at
 
 Run `syncIncomingRows()` twice with the same input. The second run should add
 zero new rows and write a duplicate-safe log entry.
+
+## OIMRQS Ops Context
+
+This repo is part of the OIMRQS Ops public proof shelf: focused programming and technical-ops work across web, internal tools, automations, data cleanup, dashboards, APIs, webhooks, QA and handoff.
+
+- Site: https://oimrqs-ops.x9kqz.uk/
+- Portfolio: https://oimrqs-ops.x9kqz.uk/portfolio/
+- Proof library: https://oimrqs-ops.x9kqz.uk/proof/
